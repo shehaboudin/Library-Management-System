@@ -4,7 +4,8 @@ using System.Text;
 
 namespace LibraryManagementSystem.Models
 {
-    internal class Person
+    public class Person
     {
+
     }
 }
