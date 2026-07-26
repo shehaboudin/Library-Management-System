@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Back_end\\Library Mangement System\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {}
+    "C:\\Users\\ESG\\Documents\\GitHub\\Library-Management-System\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {}
   },
   "projects": {
-    "D:\\Back_end\\Library Mangement System\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {
+    "C:\\Users\\ESG\\Documents\\GitHub\\Library-Management-System\\LibraryManagementSystem\\LibraryManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Back_end\\Library Mangement System\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+        "projectUniqueName": "C:\\Users\\ESG\\Documents\\GitHub\\Library-Management-System\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
         "projectName": "LibraryManagementSystem",
-        "projectPath": "D:\\Back_end\\Library Mangement System\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
-        "packagesPath": "C:\\Users\\ElBigprofessour\\.nuget\\packages\\",
-        "outputPath": "D:\\Back_end\\Library Mangement System\\LibraryManagementSystem\\LibraryManagementSystem\\obj\\",
+        "projectPath": "C:\\Users\\ESG\\Documents\\GitHub\\Library-Management-System\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+        "packagesPath": "C:\\Users\\ESG\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ESG\\Documents\\GitHub\\Library-Management-System\\LibraryManagementSystem\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\ElBigprofessour\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ESG\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
