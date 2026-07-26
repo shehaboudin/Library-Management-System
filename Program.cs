@@ -1,11 +1,11 @@
-/*﻿using LibraryManagementSystem.Models;
+/*using LibraryManagementSystem.Models;
 
 namespace LibraryManagementSystem
 {
     internal class Program
     {
         static void Main(string[] args)
-        {
+
             Book books = new Book();
             // Adding Books
             Book b1 = new Book(1, "C# Fundemintals", "Anders Helsberg", "Programming", "789456", 2000, 10);
@@ -37,7 +37,7 @@ namespace LibraryManagementSystem
 
 
             ////*****************************************************************************************************
+
         }
     }
-}
-*/
+}*/

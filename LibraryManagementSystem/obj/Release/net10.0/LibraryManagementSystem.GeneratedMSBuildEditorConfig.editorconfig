@@ -11,11 +11,7 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = LibraryManagementSystem
-<<<<<<< HEAD
 build_property.ProjectDir = D:\PROGRAAAAAAMING\BACK-END SIC\Project C#\1_st Project\Project One\Library-Management-System\LibraryManagementSystem\
-=======
-build_property.ProjectDir = D:\Back_end\Library Mangement System\LibraryManagementSystem\LibraryManagementSystem\
->>>>>>> 1f202e1644cd52563eea152cf798f68abf160040
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0

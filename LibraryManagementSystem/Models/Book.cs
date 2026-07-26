@@ -2,14 +2,11 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Text;
-
+using System.Linq;
 namespace LibraryManagementSystem.Models
 {
-<<<<<<< HEAD
     public interface ISearchable
-=======
-    public class Book
->>>>>>> 1f202e1644cd52563eea152cf798f68abf160040
+
     {
         bool IsSearchable(string name);
     }
