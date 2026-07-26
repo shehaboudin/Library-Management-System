@@ -35,6 +35,7 @@ namespace LibraryManagementSystem.Services
                     Console.WriteLine("Book is not available.");
                     return;
                 }
+                //
                 book.AvailableCopies--;
                 // Create Borrow Record
                 BorrowRecord record = new BorrowRecord(
