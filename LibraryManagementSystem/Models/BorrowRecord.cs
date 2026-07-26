@@ -4,7 +4,7 @@ using System.Text;
 
 namespace LibraryManagementSystem.Models
 {
-    internal class BorrowRecord
+    public class BorrowRecord
     {
     }
 }
