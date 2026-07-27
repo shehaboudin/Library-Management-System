@@ -2,7 +2,7 @@
 
 namespace LibraryManagementSystem
 {
-    public class Library
+     class program
     {
         static void Main(string[] args)
         {
@@ -52,45 +52,45 @@ namespace LibraryManagementSystem
             //    }
             //}
 
-                        Console.WriteLine(" Borrow& Return ");
+                Console.WriteLine("Borrow & Return");
 
-                        library Library = new library();
-                       
+                Library mylibrary = new Library();
 
-                        while (true)
-                        {
-                            Console.WriteLine("1. Borrow Book");
-                            Console.WriteLine("2. Return Book");
-                            Console.WriteLine("3. View Borrow Records");
-                            Console.WriteLine("4. Exit");
+                while (true)
+                {
+                    Console.WriteLine("1. Borrow Book");
+                    Console.WriteLine("2. Return Book");
+                    Console.WriteLine("3. View Borrow Records");
+                    Console.WriteLine("4. Exit");
 
-                            int choice = int.Parse(Console.ReadLine());
+                    int choice = int.Parse(Console.ReadLine());
 
-                            switch (choice)
-                            {
-                                case 1:
-                                    Library.BorrowBook();
-                                    break;
+                    switch (choice)
+                    {
+                        case 1:
+                            mylibrary.BorrowBook();
+                            break;
 
-                                case 2:
-                                    Library.ReturnBook();
-                                    break;
+                        case 2:
+                            mylibrary.ReturnBook();
+                            break;
 
-                                case 3:
-                                    Library.ViewBorrowRecords();
-                                    break;
+                        case 3:
+                            mylibrary.ViewBorrowRecords();
+                            break;
 
-                                case 4:
-                                    return;
+                        case 4:
+                            return;
 
-                                default:
-                                    Console.WriteLine("Invalid choice.");
-                                    break;
-                            }
-                        }
+                        default:
+                            Console.WriteLine("Invalid choice.");
+                            break;
+                    }
                 }
             }
         }
+            }
+        
     
 
 
