@@ -4,10 +4,7 @@ using System.Text;
 
 namespace LibraryManagementSystem.Models
 {
-    internal class BorrowRecord
-    {
-        public class Borrow_Record
-        {
+ 
             public class BorrowRecord
             {
                 public int Id { get; set; }
@@ -23,6 +20,7 @@ namespace LibraryManagementSystem.Models
                          DateTime borrowDate, DateTime dueDate)
                 {
                     Id = id;
+            
                     Book = book;
                     Member = member;
                     BorrowDate = borrowDate;
@@ -33,7 +31,7 @@ namespace LibraryManagementSystem.Models
                 {
                     Console.WriteLine($"Record ID: {Id}");
                     Console.WriteLine($"Book: {Book.Title}");
-                    Console.WriteLine($"Member: {Member.Name}");
+                    
                     Console.WriteLine($"Borrow Date: {BorrowDate}");
                     Console.WriteLine($"Due Date: {DueDate}");
                     Console.WriteLine($"Returned: {IsReturned}");
@@ -41,6 +39,6 @@ namespace LibraryManagementSystem.Models
             }
 
         }
-    }
-}
+    
+
 
