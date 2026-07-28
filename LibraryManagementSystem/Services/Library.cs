@@ -13,19 +13,7 @@ namespace LibraryManagementSystem.Services
             List<BorrowRecord> BorrowRecords = new List<BorrowRecord>();
             List<Member> Members = new List<Member>();
             List<Book> Books = new List<Book>();
-      //  public void AddBook(Book book)
-      //  {
-      //      bool exists = Books.Any(b => b.ISBN == book.ISBN);
-
-      //      if (exists)
-      //      {
-      //          Console.WriteLine("ISBN must be unique.");
-      //          return;
-      //      }
-
-      //      Books.Add(book);
-      //      Console.WriteLine("Book added successfully.");
-      //}
+      
         public Library()
         {
             Members.Add(new Member
